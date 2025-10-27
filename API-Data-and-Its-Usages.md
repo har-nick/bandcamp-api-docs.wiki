@@ -4,7 +4,7 @@ This page will cover some of the output data of each endpoint, including variati
 
 As a warning, this page shouldn't be relied upon when parsing and deserializing data. While I haven't experienced it myself over around a year, names and their values' datatypes can obviously be changed at any time.
 
-For a Kotlin representation, take a look at [Troupetent's DTO files](https://github.com/har-nick/troupetent/tree/main/app/src/main/java/com/harnick/troupetent/data/remote/bandcamp/dto).
+For a Kotlin representation, see [BandKit](https://github.com/har-nick/BandKit).
 
 ## Endpoint Data
 
