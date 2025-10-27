@@ -1,3 +1,5 @@
+The information contained here was used to create [BandKit](https://github.com/har-nick/BandKit). I'd recommend checking that out, if you haven't already.
+
 This wiki is less of a wiki, and more notable things I've found and considered documenting for posterity, just in case anyone picks this up or fancies creating their own app or service (God help them).
 
 Obviously what you read here is subject to change, but unlikely to see anything major beyond additions. Bandcamp is a large company and changing their stack around now would be nuts.
